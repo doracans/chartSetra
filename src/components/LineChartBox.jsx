@@ -19,7 +19,7 @@ const data = [
 
 export default function LineChartBox() {
   return (
-    <div className="bg-[#F8F9FB] p-5 rounded-2xl border border-[#E6E8EE] shadow-sm">
+    <div className="bg-[#FFFFFF] p-5 rounded-2xl border border-[#E6E8EE] shadow-sm">
 
       {/* HEADER */}
       <h2 className="text-sm font-semibold flex items-center gap-1">
